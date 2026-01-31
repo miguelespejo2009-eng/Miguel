@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buenas Noches 💖</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 25px;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #fff;
+        }
+
+        h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+
+        button {
+            padding: 15px 25px;
+            margin: 10px;
+            font-size: 18px;
+            cursor: pointer;
+            border: none;
+            border-radius: 12px;
+            background-color: #fff;
+            color: #333;
+            font-weight: bold;
+            transition: transform 0.1s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        #frase {
+            margin-top: 30px;
+            font-size: 20px;
+            font-weight: bold;
+            min-height: 70px;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Buenas ****** 🤍</h1>
+    <p>***** ** bot&oacute;n y recibe ** ******* m&iacute;o **** dormir 🤍</p>
+    <p><button id="boton">Desc&uacute;brelo</button></p>
+    <div id="frase"><br></div>
+    <script>
+        const frases = [
+          "Te amo muchísimo, que descanses 🤍",
+          "Duerme bien, mi cielo, te amo 🤍",
+          "Buenas noches, mi vida, sueña bonito 🤍",
+          "Te mando un abrazo enorme y mucho amor 🤍",
+          "Que tengas dulces sueños, te amo mucho 🤍",
+          "Cierra los ojos y recuerda que te quiero 🤍",
+          "Descansa tranquila, mi corazón es tuyo 🤍",
+          "Que tu noche sea tan bonita como tú 🤍",
+          "Duerme y sueña conmigo 🤍",
+          "Te amo y te deseo la mejor noche 🤍",
+          "Buenas noches, mi reina, te adoro 🤍",
+          "Que descanses, mi amor, y despiertes feliz 🤍",
+          "Te envío todo mi cariño antes de dormir 🤍",
+          "Que la luna te acompañe y te cuide 🤍",
+          "Mi último pensamiento del día eres tú 🤍",
+          "Duerme bien, mi amor, te amo infinito 🤍"
+        ];
+        
+        const boton = document.getElementById("boton");
+        const fraseDiv = document.getElementById("frase");
+        
+        boton.addEventListener("click", () => {
+          const indice = Math.floor(Math.random() * frases.length);
+          fraseDiv.innerText = frases[indice];
+        });
+    </script>
+
+<div style="color: red">Prueba de Word a HTML - por favor <a href="https://wordtohtml.net/site/payment">Go PRO</a> para obtener el HTML completo.</div>
+</body>
+
+</html>
